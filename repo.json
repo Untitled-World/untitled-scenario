@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-scenario",
+  "kind": "scenario",
+  "mode": "index-only",
+  "childManaged": true,
+  "children": [
+    "untitled-scenario-background-s-0001-0300",
+    "untitled-scenario-background-s-0301-0600",
+    "untitled-scenario-background-s-0601-0900",
+    "untitled-scenario-background-a",
+    "untitled-scenario-background-h",
+    "untitled-scenario-background-rest",
+    "untitled-scenario-movie-link",
+    "untitled-scenario-movie-link2",
+    "untitled-scenario-movie-link3",
+    "untitled-scenario-movie-unit",
+    "untitled-scenario-effect"
+  ],
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-scenario/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-scenario/",
+  "status": "planned"
+}
