@@ -1,0 +1,322 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 351856902256450410
+  },
+  "m_Name": "areatalk02_047",
+  "ScenarioId": "areatalk02_047",
+  "AppearCharacters": [
+    {
+      "Character2dId": 13,
+      "CostumeType": "13tsukasa_normal"
+    },
+    {
+      "Character2dId": 16,
+      "CostumeType": "16rui_normal"
+    }
+  ],
+  "FirstLayout": [
+    {
+      "PositionSide": 3,
+      "Character2dId": 13,
+      "CostumeType": "13tsukasa_normal",
+      "MotionName": "m-tsukasa-nod03",
+      "FacialName": "face_smile_02",
+      "OffsetX": 0.0
+    },
+    {
+      "PositionSide": 7,
+      "Character2dId": 16,
+      "CostumeType": "16rui_normal",
+      "MotionName": "m-normal-pose04",
+      "FacialName": "face_normal_01",
+      "OffsetX": 0.0
+    }
+  ],
+  "FirstBgm": "",
+  "EpisodeMusicVideoId": "",
+  "FirstBackground": "",
+  "FirstAisacValue": "",
+  "FirstCharacterLayoutMode": 0,
+  "Snippets": [
+    {
+      "Index": 0,
+      "Action": 1,
+      "ProgressBehavior": 1,
+      "ReferenceIndex": 0,
+      "Delay": 0.0
+    },
+    {
+      "Index": 0,
+      "Action": 1,
+      "ProgressBehavior": 1,
+      "ReferenceIndex": 1,
+      "Delay": 0.0
+    },
+    {
+      "Index": 0,
+      "Action": 1,
+      "ProgressBehavior": 1,
+      "ReferenceIndex": 2,
+      "Delay": 0.0
+    },
+    {
+      "Index": 0,
+      "Action": 1,
+      "ProgressBehavior": 1,
+      "ReferenceIndex": 3,
+      "Delay": 0.0
+    },
+    {
+      "Index": 0,
+      "Action": 1,
+      "ProgressBehavior": 1,
+      "ReferenceIndex": 4,
+      "Delay": 0.0
+    },
+    {
+      "Index": 0,
+      "Action": 1,
+      "ProgressBehavior": 1,
+      "ReferenceIndex": 5,
+      "Delay": 0.0
+    },
+    {
+      "Index": 0,
+      "Action": 4,
+      "ProgressBehavior": 0,
+      "ReferenceIndex": 0,
+      "Delay": 3.5
+    }
+  ],
+  "TalkData": [
+    {
+      "TalkCharacters": [
+        {
+          "Character2dId": 13
+        }
+      ],
+      "WindowDisplayName": "司",
+      "Body": "次のショーの演出なんだが、跳ぶというのはどうだ？",
+      "TalkTention": 0,
+      "LipSync": 1,
+      "MotionChangeFrom": 1,
+      "Motions": [],
+      "Voices": [
+        {
+          "Character2dId": 13,
+          "VoiceId": "areatalk_2_047_001",
+          "Volume": 1.0
+        }
+      ],
+      "Speed": 0.0,
+      "FontSize": 0,
+      "WhenFinishCloseWindow": 0,
+      "RequirePlayEffect": 0,
+      "EffectReferenceIdx": 0,
+      "RequirePlaySound": 0,
+      "SoundReferenceIdx": 0,
+      "TargetValueScale": 0.0
+    },
+    {
+      "TalkCharacters": [
+        {
+          "Character2dId": 16
+        }
+      ],
+      "WindowDisplayName": "類",
+      "Body": "跳ぶ、か……それはスケールも大きくて素晴らしいね。\nでもまずは、筋力を鍛えるところから始めなくては",
+      "TalkTention": 0,
+      "LipSync": 1,
+      "MotionChangeFrom": 1,
+      "Motions": [
+        {
+          "Character2dId": 16,
+          "MotionName": "m-normal-tilthead04",
+          "FacialName": "face_smile_01",
+          "TimingSyncValue": 0.0
+        }
+      ],
+      "Voices": [
+        {
+          "Character2dId": 16,
+          "VoiceId": "areatalk_2_047_002",
+          "Volume": 1.0
+        }
+      ],
+      "Speed": 0.0,
+      "FontSize": 0,
+      "WhenFinishCloseWindow": 0,
+      "RequirePlayEffect": 0,
+      "EffectReferenceIdx": 0,
+      "RequirePlaySound": 0,
+      "SoundReferenceIdx": 0,
+      "TargetValueScale": 0.0
+    },
+    {
+      "TalkCharacters": [
+        {
+          "Character2dId": 13
+        }
+      ],
+      "WindowDisplayName": "司",
+      "Body": "ん？　筋力？",
+      "TalkTention": 0,
+      "LipSync": 1,
+      "MotionChangeFrom": 1,
+      "Motions": [
+        {
+          "Character2dId": 13,
+          "MotionName": "m-normal-tilthead03",
+          "FacialName": "face_normal_01",
+          "TimingSyncValue": 0.0
+        }
+      ],
+      "Voices": [
+        {
+          "Character2dId": 13,
+          "VoiceId": "areatalk_2_047_003",
+          "Volume": 1.0
+        }
+      ],
+      "Speed": 0.0,
+      "FontSize": 0,
+      "WhenFinishCloseWindow": 0,
+      "RequirePlayEffect": 0,
+      "EffectReferenceIdx": 0,
+      "RequirePlaySound": 0,
+      "SoundReferenceIdx": 0,
+      "TargetValueScale": 0.0
+    },
+    {
+      "TalkCharacters": [
+        {
+          "Character2dId": 16
+        }
+      ],
+      "WindowDisplayName": "類",
+      "Body": "ジャンプそのものは装置やジェット噴射で可能だろうけど、\n空中での姿勢の維持には体幹や筋力が不可欠だよ",
+      "TalkTention": 0,
+      "LipSync": 1,
+      "MotionChangeFrom": 1,
+      "Motions": [
+        {
+          "Character2dId": 16,
+          "MotionName": "m-normal-nod04",
+          "FacialName": "face_normal_01",
+          "TimingSyncValue": 0.0
+        }
+      ],
+      "Voices": [
+        {
+          "Character2dId": 16,
+          "VoiceId": "areatalk_2_047_004",
+          "Volume": 1.0
+        }
+      ],
+      "Speed": 0.0,
+      "FontSize": 0,
+      "WhenFinishCloseWindow": 0,
+      "RequirePlayEffect": 0,
+      "EffectReferenceIdx": 0,
+      "RequirePlaySound": 0,
+      "SoundReferenceIdx": 0,
+      "TargetValueScale": 0.0
+    },
+    {
+      "TalkCharacters": [
+        {
+          "Character2dId": 16
+        }
+      ],
+      "WindowDisplayName": "類",
+      "Body": "というわけで、司くんにはボディビルダーも真っ青な、\nバキバキマッスルになってもらおうじゃないか！",
+      "TalkTention": 0,
+      "LipSync": 1,
+      "MotionChangeFrom": 1,
+      "Motions": [
+        {
+          "Character2dId": 16,
+          "MotionName": "m-normal-pride01",
+          "FacialName": "face_smug_01",
+          "TimingSyncValue": 0.0
+        }
+      ],
+      "Voices": [
+        {
+          "Character2dId": 16,
+          "VoiceId": "areatalk_2_047_005a",
+          "Volume": 1.0
+        }
+      ],
+      "Speed": 0.0,
+      "FontSize": 0,
+      "WhenFinishCloseWindow": 0,
+      "RequirePlayEffect": 0,
+      "EffectReferenceIdx": 0,
+      "RequirePlaySound": 0,
+      "SoundReferenceIdx": 0,
+      "TargetValueScale": 0.0
+    },
+    {
+      "TalkCharacters": [
+        {
+          "Character2dId": 13
+        }
+      ],
+      "WindowDisplayName": "司",
+      "Body": "い、いかん、変なスイッチを入れてしまった……！\n類、さっき言ったことは忘れろ。\nショーで大事なのはストーリーだ。そっちで頑張ろう！　な？",
+      "TalkTention": 0,
+      "LipSync": 1,
+      "MotionChangeFrom": 1,
+      "Motions": [
+        {
+          "Character2dId": 13,
+          "MotionName": "m-tsukasa-angry02",
+          "FacialName": "face_surprise_01",
+          "TimingSyncValue": 0.0
+        }
+      ],
+      "Voices": [
+        {
+          "Character2dId": 13,
+          "VoiceId": "areatalk_2_047_006",
+          "Volume": 1.0
+        }
+      ],
+      "Speed": 0.0,
+      "FontSize": 0,
+      "WhenFinishCloseWindow": 1,
+      "RequirePlayEffect": 0,
+      "EffectReferenceIdx": 0,
+      "RequirePlaySound": 0,
+      "SoundReferenceIdx": 0,
+      "TargetValueScale": 0.0
+    }
+  ],
+  "LayoutData": [
+    {
+      "Type": 0,
+      "SideFrom": 3,
+      "SideFromOffsetX": 0.0,
+      "SideTo": 3,
+      "SideToOffsetX": 0.0,
+      "DepthType": 0,
+      "Character2dId": 13,
+      "CostumeType": "",
+      "MotionName": "m-tsukasa-nod04",
+      "FacialName": "face_smile_09",
+      "MoveSpeedType": 0
+    }
+  ],
+  "SpecialEffectData": [],
+  "SoundData": [],
+  "NeedBundleNames": [],
+  "IncludeSoundDataBundleNames": [],
+  "ScenarioSnippetCharacterLayoutModes": []
+}
